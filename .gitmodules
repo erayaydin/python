@@ -1,3 +1,7 @@
 [submodule "Projects/BWSync"]
 	path = Projects/BWSync
 	url = git@github.com:erayaydin/bwsync.git
+[submodule "Examples/ceng-111"]
+	path = Examples/ceng-111
+	url = git@github.com:erayaydin/python-ceng-111.git
+	branch = main
